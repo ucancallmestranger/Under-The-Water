@@ -917,7 +917,20 @@ aside.toc {
 .pagination {
     border-top: 1px solid #2e2e2e !important;
   }
-	
+
+.entry table tbody tr:nth-child(odd) {
+    background-color: #1a1a1a !important;
+  }
+
+.entry table tbody tr:nth-child(even) {
+    background-color: #222222 !important;
+  }
+
+.entry table thead th {
+    background-color: #2a2a2a !important;
+    color: #e0e0e0 !important;
+  }
+
 }
 
 /* 目录折叠按钮 */
